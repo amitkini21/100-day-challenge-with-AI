@@ -4,7 +4,7 @@ One small project a day, built with AI. Each day lives in its own folder and run
 
 | Day | Project | Play it | Code |
 | --- | ------- | ------- | ---- |
-| 1 | **Math Mayhem**: a retro 8-bit math game with Game Boy sounds and music | _link coming soon_ | [day-001-math-mayhem](day-001-math-mayhem) |
+| 1 | **Math Mayhem**: a retro 8-bit math game with Game Boy sounds and music | [Play](https://mathmayhem.vercel.app) | [day-001-math-mayhem](day-001-math-mayhem) |
 
 ## Run a day locally
 
